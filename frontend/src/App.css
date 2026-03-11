@@ -1,0 +1,84 @@
+body {
+  background-color: #fafafa;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.post {
+  width: 420px;
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.profile-pic {
+  width: 35px;
+  height: 35px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.username {
+  font-weight: bold;
+}
+
+.post-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+.icons {
+  padding: 10px;
+  font-size: 20px;
+}
+
+.comments {
+  padding: 0 10px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.comment {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.warning {
+  color: red;
+  padding: 0 10px;
+  font-size: 13px;
+}
+
+.comment-box {
+  display: flex;
+  border-top: 1px solid #dbdbdb;
+}
+
+.comment-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.comment-box button {
+  border: none;
+  background: none;
+  color: #0095f6;
+  font-weight: bold;
+  padding: 10px;
+  cursor: pointer;
+}
